@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "LandMiner Extension",
+    "version": "1.0.0",
+    "description": "Chrome Extension for LandMiner",
+    "permissions": [
+        "activeTab",
+        "storage"
+    ],
+    "action": {
+        "default_popup": "index.html"
+    },
+    "background": {
+        "service_worker": "src/background.ts",
+        "type": "module"
+    }
+}
